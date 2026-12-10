@@ -4,7 +4,7 @@ pipeline {
             stage('Stage 1') {
                 steps {
                     sh'''
-                    set +e
+                    set +e +x
                     echo "testing..."
                     '''
                 }
